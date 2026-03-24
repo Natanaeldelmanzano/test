@@ -1,0 +1,73 @@
+MAPEO DE REFERENCIAS MANUAL-PÁGINA PARA TODOS LOS TESTS A-H
+=============================================================
+
+ESTRUCTURA DE MANUALES:
+- Vol1 (págs 12-147): Capítulos 1-5 (Accidentes, Dinámica, Conducción, Aptitudes, Grupos de riesgo)
+- Vol2 (págs 38+): Capítulos 6-12 (Velocidad, Alcohol, Drogas, Enfermedades, Sueño, Fatiga, Estrés)
+- Vol3 (págs 1+): Capítulos 13-16 (Seguridad activa/pasiva, Conducción preventiva, Actuación accidentes, Cumplimiento)
+
+REFERENCIAS POR TEMA:
+
+TEMA: Atropellos y Peatones
+- Atropello ciclistas/señales acústicas → Vol1 pag141
+- Atropello peatones → Vol1 pag131-135
+- Atropello niños → Vol1 pag133
+- Grupos de riesgo (peatones, ciclistas) → Vol1 pag122-147
+
+TEMA: Seguridad (Cinturones, Airbags)
+- Lesiones cinturón seguridad → Vol1 pag59
+- Efecto submarino → Vol1 pag52
+- Latigazo cervical → Vol1 pag53
+- Lesiones cabeza/tórax/abdomen → Vol1 pag55-61
+
+TEMA: Magnitud del Problema
+- Costes accidentes → Vol1 pag18-19
+- Distribución temporal (noche/navidad) → Vol1 pag29-30
+- Vehículos con más accidentes → Vol1 pag25
+- Muertos carretera vs ciudad → Vol1 pag30
+- Factores de riesgo → Vol1 pag20-22
+
+TEMA: Conducción
+- Principios circulación vial → Vol3
+- Principio de precaución/defensa → Vol3 pag110
+- Conducción preventiva → Vol3 pag110-137
+- Datos sobre conducción previa → Vol1 pag64-91
+
+TEMA: Primeros Auxilios y Actuación en Accidente
+- Masaje cardíaco → Vol3 pag160
+- P.A.S. (Proteger, Alertar, Socorrer) → Vol3 pag148
+- Soporte vital básico → Vol3 pag155-165
+- Protocolo accidente → Vol3 pag148-165
+
+TEMA: Puntos y Cumplimiento de Normas
+- Crédito de puntos → Vol3
+- Cursos recuperación → Vol3
+- Sistema puntos → Vol3
+- Infracciones → Vol3
+
+TEMA: Estudios de Siniestralidad
+- Causas conductores mayores → Vol1 pag144
+- Grupos de riesgo → Vol1 pag122-147
+- Lesiones por tipo de vehículo → Vol1 pag40-61, Vol3 pag1-50
+
+TEMA: Normas y Leyes
+- Tráfico desde punto de vista jurídico → Vol3
+- Ley sobre tráfico → Vol3
+- Código Penal → Vol3
+- ITV → Vol1 pag26-27
+
+TEMA: Distribución de Accidentes
+- Estación del año → Vol1 pag28-29
+- Momento del día (entrada/salida trabajo) → Vol1 pag29-30
+- Zonas urbanas vs carreteras → Vol1 pag27-30
+
+TEMA: Prevención
+- Prevención primaria → Vol1 pag35
+- Prevención secundaria → Vol1 pag35
+- Prevención terciaria → Vol1 pag35
+
+NOTAS IMPORTANTES:
+- Las preguntas pueden repetirse entre tests con pequeñas variaciones
+- Si una pregunta parece sobre el mismo tema, usar misma referencia
+- En caso de duda, usar referencias de páginas generales del capítulo
+- Vol3 no siempre tiene números de página, usar Cap#

@@ -1,0 +1,481 @@
+Test,NumPregunta,Pregunta,RespuestaCorrecta,Manual,Página
+A,1,Para evitar atropello ciclistas sería recomendable,b,Vol1,141
+A,2,El tráfico desde punto de vista jurídico garantizar equilibrio,a,Vol3,166
+A,3,Lesiones por uso cinturón seguridad incorrecto,a,Vol1,59
+A,4,Protocolo accidente proteger y alertar emergencias,b,Vol3,148
+A,5,Principios circulación solidaridad y respeto,b,Vol3,166
+A,6,Protección víctimas accidente ofrecerr ayuda especializada,b,Vol3,148
+A,7,Siniestros juveniles más frecuentes,c,Vol1,122
+A,8,Prin de precaución defensa pensar errores demás,a,Vol3,110
+A,9,Riesgo nocturno accidente duplicarse,b,Vol1,29
+A,10,Tras impacto frontal desplaza hacia arriba efecto submarino,c,Vol1,52
+A,11,Vehículos más accidentes víctimas turismos,a,Vol1,25
+A,12,Atropello niños imprudencias comportamiento,c,Vol1,122
+A,13,Masaje cardíaco víctima no respira,b,Vol3,160
+A,14,Crédito inicial máximo permiso licencia,a,Vol3,166
+A,15,Costes directos indirectos accidente legal materiales,a,Vol1,18
+A,16,Muertos vías interurbanas mayor que urbanas,a,Vol1,29
+A,17,Permiso licencia conducción perderse agota crédito,c,Vol3,166
+A,18,Vehículo delito decomiso instrumento,a,Vol3,170
+A,19,Personas mayores grupo riesgo siniestralidad,c,Vol1,122
+A,20,Evitar atropello peatones moderar velocidad pasos,c,Vol3,110
+A,21,Accidente valoración inicial situaciones estimando heridos,c,Vol3,148
+A,22,Infracciones atropellos estacionar pasos peatones,a,Vol1,122
+A,23,Esguince cervical latigazo desde 10 km/h,b,Vol1,50
+A,24,Infracciones leves castigo máximo 12 puntos,b,Vol3,166
+A,25,Investigaciones tráfico accidentes factores riesgo,c,Vol1,12
+A,26,Lesiones cabeza muy frecuentes graves,c,Vol1,50
+A,27,Atropello peatones diseño exterior vehículos factor,c,Vol1,55
+A,28,Curso sensibilización reeducación vial duración máxima,c,Vol3,170
+A,29,Prevención terciaria rehabilitación accidentado,a,Vol1,12
+A,30,Lesiones bicicleta columna vertebral poco frecuente,c,Vol1,60
+A,31,Accidente turismo hasta detiene energía transforma,c,Vol1,40
+A,32,Grupos riesgo personas más probabilidades siniestros,a,Vol1,122
+A,33,Accidentes fallo vehículo mantenimiento inadecuado,a,Vol1,20
+A,34,Temporada mayor accidentes verano,c,Vol1,25
+A,35,Lesiones abdomen golpe daños órganos,c,Vol1,52
+A,36,Prevención secundaria minimizar consecuencias siniestro,b,Vol3,148
+A,37,Mayor víctimas accidente carretera interurbanas,c,Vol1,29
+A,38,Personas mayores más siniestros intersecciones,c,Vol1,122
+A,39,Ley Tráfico objetivo proteger cuidar usuarios,c,Vol3,166
+A,40,Colisiones laterales lesiones tórax,a,Vol1,52
+A,41,Permiso puntos bonificación 12 puntos tres años,a,Vol3,166
+A,42,Conducir alcohol drogas delito prisión,a,Vol2,34
+A,43,Lesiones ciclomotores motocicletas columna frecuentes,b,Vol1,58
+A,44,Lesiones accidente ligero transporte cabeza frecuentes,c,Vol1,60
+A,45,Principios circulación vial precaución seguridad,b,Vol3,110
+A,46,Infracciones atropellos estacionar acera peatón,b,Vol1,122
+A,47,Atención mantener sostenida alcohol drogas fármacos,a,Vol1,108
+A,48,Riesgo sufrir accidente personas mayores intersecciones,c,Vol1,122
+A,49,Energía acumulada vehículo velocidad transforma lesiones,c,Vol1,40
+A,50,Grupos riesgo personas implicadas siniestros,a,Vol1,122
+A,51,Accidente fallo vehículo aleatorio inevitable,c,Vol1,20
+A,52,Estación mayor accidentes circulación invierno,b,Vol1,25
+A,53,Lesiones abdomen daño órganos internos,c,Vol1,52
+A,54,Prevención siniestro evitar tenga lugar,a,Vol3,148
+A,55,Accidentes vías urbanas ciudad,b,Vol1,29
+A,56,Personas mayores siniestros atención rápida decisión,c,Vol1,122
+A,57,Normativa tráfico proteger usuarios garantizar eficacia,c,Vol3,166
+A,58,Colisiones laterales lesiones tórax importantes,a,Vol1,52
+A,59,Modelo permiso puntos bonificación 12 máximo,c,Vol3,166
+A,60,Conducir alcohol estupefacientes delito prisión,a,Vol2,34
+B,1,Airbag cinturón sistemas complementarios,a,Vol3,70
+B,2,Chaleco reflectante dónde colocarse,c,Vol2,128
+B,3,Fatiga conducir descanso dificultad conducción,a,Vol2,128
+B,4,Cambiar horas sueño somnolencia riesgo,c,Vol2,106
+B,5,Cinturón seguridad correctamente incómodo habitual,a,Vol3,70
+B,6,Factores vehículo fatiga asiento iluminación,a,Vol2,128
+B,7,Normativa tiempos conducción descanso territorio UE,a,Vol2,128
+B,8,Neumáticos desgaste presión inadecuada,a,Vol2,16
+B,9,Deslumbramiento medidas deslumbramiento mirar fijo,c,Vol1,99
+B,10,Descanso diario fraccionado al menos 3 horas,a,Vol2,128
+B,11,ABS frenada emergencia amortiguadores malo,a,Vol3,75
+B,12,Neumáticos SIN cámara pinchazo resistencia,c,Vol2,16
+B,13,Cinturón asientos traseros obligatorio,c,Vol3,70
+B,14,Pruebas choque impacto lateral liberarse,c,Vol3,80
+B,15,Cinturón impacto frontal reduce fallecimiento,c,Vol3,70
+B,16,Cinturón función amortiguar deceleración,b,Vol3,70
+B,17,Descanso insuficiente fatiga crónica capacidades,c,Vol2,106
+B,18,Higiene sueño evitar alcohol noche,c,Vol2,106
+B,19,Elegir casco no baile moverse,b,Vol3,75
+B,20,Reposacabezas efectivo activo automático,b,Vol3,75
+B,21,Cambiar neumáticos revisar grietas bultos,b,Vol2,16
+B,22,Apnea Hipopnea Sueño SAHS acudir médico,b,Vol2,106
+B,23,Somnolencia factores momento día mediodía,c,Vol2,106
+B,24,Cinturón accidente posible uso siempre,a,Vol3,70
+B,25,Permanecer despierto dormir resistencia,a,Vol2,106
+B,26,Crash tests velocidad moderada 56-64,c,Vol3,80
+B,27,Retención infantil sentido inverso marcha,a,Vol3,75
+B,28,Reposacabezas traseras ocupantes latigazo,c,Vol3,75
+B,29,Somnolencia afecta conducción tomar decisiones,a,Vol2,106
+B,30,Freno fondo sin resistencia aire embrague,c,Vol3,75
+B,31,Certificado chaleco normativa vigor,a,Vol3,75
+B,32,Somnolencia momento día 3-5 mañana 14-16,a,Vol2,106
+B,33,Carretera fallo mecánico neumáticos 60%,a,Vol2,16
+B,34,Chaleco respaldo asiento pierde reflectante sol,a,Vol3,75
+B,35,Cinturón colocado cinta torácica clavícula,b,Vol3,70
+B,36,Cambiar neumáticos revisar tuercas 200 km,a,Vol2,16
+B,37,Lesiones dos ruedas casco trayectos,b,Vol3,75
+B,38,Higiene sueño acostarse levantarse horas,b,Vol2,106
+B,39,Fatiga volante mal estado vehículo ruido,b,Vol2,128
+B,40,OMS cinturón invento vidas salvadas,c,Vol3,70
+B,41,Elegir casco ajustado talla,a,Vol3,75
+B,42,Niño pie interior vehículo seguro,c,Vol3,75
+B,43,Neumáticos desgaste cargado vehículo,a,Vol2,16
+B,44,Fatiga recomendable descansar frecuencia,c,Vol2,128
+B,45,Airbag cinturón frenada lesiones,c,Vol3,70
+B,46,Fatiga crónica seguridad vial problema,c,Vol2,106
+B,47,Niños retención infantil lesiones cervicales,a,Vol3,75
+B,48,Freno emergencia embrague arrancar,a,Vol3,75
+B,49,Apnea Hipopnea Tabaquismo factor,a,Vol2,106
+B,50,Servofreno emergencia BAS presión freno,a,Vol3,75
+B,51,Fatiga vía densidad tráfico,a,Vol2,128
+B,52,Efecto submarino toalla aislante cinturón,b,Vol3,70
+B,53,Somnolencia procesar información reacción,a,Vol2,106
+B,54,Normativa tiempos conducción descanso máximo 9,b,Vol2,128
+B,55,Cinturón trayectos cortos necesario,c,Vol3,70
+B,56,Sueño conducción accidentes principalmente noche,c,Vol2,106
+B,57,Reposacabezas elemento lujo salvacuellos,a,Vol3,75
+B,58,Descanso insuficiente regular fatiga crónica,c,Vol2,106
+B,59,Neumáticos presión insuficiente desgaste,a,Vol2,16
+B,60,Crash tests velocidad impacto lateral,c,Vol3,80
+C,1,Conducción eficiente ventajas disminuye siniestros,a,Vol3,131
+C,2,Buen conductor prever evitar críticas,a,Vol1,68
+C,3,Distancia reacción frenado detención,c,Vol1,103
+C,4,Atribuciones comunes negativas culpar demás,b,Vol1,85
+C,5,Superar 60 km/h urbana delito,a,Vol3,131
+C,6,Conducción prolongada autovías peligrosa percepción,b,Vol3,131
+C,7,Velocidad excesiva factor riesgo 1 de 7,b,Vol2,20
+C,8,Adaptar velocidad circunstancias detener seguridad,a,Vol3,131
+C,9,Atención prolongada alcohol drogas fármacos,a,Vol1,108
+C,10,Energía accidente no absorbida vehículo ocupantes,c,Vol1,42
+C,11,Conducción preventiva principio prudencia,b,Vol3,110
+C,12,Colisiones laterales frecuentes urbanas,b,Vol1,50
+C,13,Calzadas heladas prestar atención hielo,a,Vol3,126
+C,14,Vuelco ocupantes golpes habitáculo,b,Vol1,50
+C,15,Lesiones columna vertebral frecuentes graves,b,Vol1,49
+C,16,Calor aumenta tiempo reacción fatiga,b,Vol3,128
+C,17,Agudeza visual alteraciones peligro,b,Vol1,99
+C,18,Conducta volante actitud negativa normas,b,Vol1,85
+C,19,Tiempo reacción normal 0,75 segundos,b,Vol1,103
+C,20,Entorno tráfico distracción saturación información,a,Vol1,108
+C,21,Capacidad visual deterioro riesgo aumenta,a,Vol1,99
+C,22,Lluvia badenes zonas inundables atención,a,Vol3,126
+C,23,Motocicletas 125cc lesiones tórax,a,Vol1,58
+C,24,Variables conducta agresiva interpretación intenciones,c,Vol1,85
+C,25,Impacto frontal cinturón niños respaldos,c,Vol1,50
+C,26,Alcohol visión periférica modificar,a,Vol1,99
+C,27,Colgar móvil conductor sigue pensando,c,Vol1,108
+C,28,Código Penal temeridad manifiesta prisión,b,Vol3,131
+C,29,Toma decisiones percepción previsión decisión acción,a,Vol1,68
+C,30,Suceso violento conducción velocidad elevada,c,Vol1,85
+C,31,Aceptación riesgo dispuesto aceptar situación,b,Vol1,83
+C,32,Percibir riesgo reducir nivel aceptar,c,Vol1,83
+C,33,Calor reacción evento tráfico retrasada,b,Vol3,128
+C,34,Lesiones cabeza accidente muy frecuentes graves,c,Vol1,49
+C,35,Impacto frontal desplaza arriba fracturas costillas,a,Vol1,50
+C,36,Circulación seguridad distancia 2-3 segundos,c,Vol3,118
+C,37,Variables agresión anonimato impunidad,c,Vol1,85
+C,38,Lesiones pesados abdomen relativamente frecuentes,b,Vol1,60
+C,39,Atención selectiva ignorar estímulos irrelevantes,b,Vol1,108
+C,40,Efecto túnel velocidad elevada peligros laterales,b,Vol2,27
+C,41,Llamada móvil peligro conteste,b,Vol1,108
+C,42,Conducción eficiente marchas largas,b,Vol3,131
+C,43,Alterar riesgo comportamiento adecuado reducir,a,Vol1,83
+C,44,Energía vehículo masa velocidad,b,Vol1,42
+C,45,Aprendizajes informales observar conductores,c,Vol1,85
+C,46,Automatizar conductas riesgo accidente,b,Vol1,85
+C,47,Mirada desviar tarea conducción distracción,b,Vol1,108
+C,48,Colisión alcance esguince cervical,a,Vol1,50
+C,49,Lluvia encender alumbrado visibilidad,b,Vol3,126
+C,50,Visión lejos conductor mira 20 segundos,b,Vol3,110
+C,51,Edad avanzada atención capacidad control,c,Vol1,108
+C,52,Campo visual estrechamiento visión túnel,a,Vol1,99
+C,53,Agudeza visual campo visual reaccionar anticiparse,b,Vol1,99
+C,54,Atropello peatones más dañada cabeza,c,Vol1,60
+C,55,Tiempo reacción depende estado conductor,b,Vol1,103
+C,56,Distancia reacción percibe obstáculo frena vehículo,a,Vol1,103
+C,57,Nieve conducción conveniente marcas,a,Vol3,126
+C,58,Estrechamiento campo visual visión túnel,a,Vol1,99
+C,59,Capacidades psicofisiológicas atencionales selección,c,Vol1,108
+C,60,Atención conductores distracciones información tráfico,a,Vol1,108
+D,1,Profundidad espacio conducción estimación distancias,c,Vol1,99
+D,2,Entorno tráfico distracción saturación información,b,Vol1,108
+D,3,Oído percepción información previene riesgos,a,Vol1,99
+D,4,Carretera mayor mortalidad velocidad circulación,b,Vol2,20
+D,5,Cannabis relajación excesiva somnolencia,a,Vol2,64
+D,6,Drogas perturbadoras trastornos percepción atención,c,Vol2,64
+D,7,Muertos accidentes siglo XX España,b,Vol1,12
+D,8,Alcohol visión periférica modificar,c,Vol1,99
+D,9,Atención prolongada alcohol drogas fármacos,c,Vol1,108
+D,10,Alcohol capacidades psicomotrices pérdida eficacia,c,Vol2,34
+D,11,Drogas depresoras Sistema Nervioso Central,b,Vol2,64
+D,12,Conducta violenta conducción rasgo define,a,Vol1,85
+D,13,Alcohol fármacos alterar efectos,a,Vol2,34
+D,14,Bebida alcohólica tasa alcoholemia absorción,a,Vol2,34
+D,15,Alcohol éxtasis mezcla conducción aumento,c,Vol2,34
+D,16,Mes trágicas cifras carreteras diciembre,a,Vol2,20
+D,17,Cambios luminosidad afectan conducción,a,Vol1,99
+D,18,Factores atribuciones comportamiento conductores,b,Vol1,85
+D,19,Percepción riesgo cada conductor diferente,b,Vol1,83
+D,20,Comportamiento conductor predisposición toma decisiones,a,Vol1,68
+D,21,Vejez vehículo 10 años revisar frecuencia,b,Vol2,16
+D,22,Alcohol comportamiento infracciones adelantamientos,a,Vol2,34
+D,23,LSD ácido lisérgico flashbacks sorprenden,a,Vol2,64
+D,24,Estados emocionales ira enfado conducción,c,Vol1,85
+D,25,Alcoholemia tendencia internacional endurecer consecuencias,b,Vol2,34
+D,26,Experiencia conducción confianza hacer riesgo,a,Vol1,68
+D,27,Móvil colgar guardar pensamiento conversación,c,Vol1,108
+D,28,Toma decisiones etapa decisión opción elegir,a,Vol1,68
+D,29,Alcohol euforia conductas desinhibidas,b,Vol2,34
+D,30,Accidentes mayoría adaptar circunstancias,b,Vol1,12
+D,31,Campo visual conducción nocturna alterado,b,Vol1,99
+D,32,Vehículos colectivos autobuses accidentes bajo,c,Vol1,25
+D,33,Drogas perturbadoras inhalantes colas disolventes,c,Vol2,64
+D,34,Alcohol funciones perceptivas dificultad velocidad,c,Vol2,34
+D,35,Trucos alcoholemia café chicles horas,c,Vol2,34
+D,36,Tabaco conducción graves peligros,a,Vol2,64
+D,37,Percibir riesgo reducir nivel aceptar,a,Vol1,83
+D,38,Variables agresión territorio privado,b,Vol1,85
+D,39,Móvil conducción disminuir atención,b,Vol1,108
+D,40,Alcoholemia tasa segura evitar alcohol,b,Vol2,34
+D,41,Accidentes prioritario salud pública,c,Vol1,12
+D,42,Estado psicofísico afecta atención fatiga,a,Vol1,108
+D,43,Percepción riesgo riesgo subjetivo percibido,b,Vol1,83
+D,44,Motivado seguridad distancia adecuada,b,Vol1,68
+D,45,Conducción tráfico motoras capacidades,a,Vol1,108
+D,46,Drogas estimulantes anfetaminas cocaína,a,Vol2,64
+D,47,Cocaína concentración disminuir,c,Vol2,64
+D,48,Atención organizar coordinar información tráfico,a,Vol1,108
+D,49,Anfetaminas seguridad vial estimulación,c,Vol2,64
+D,50,Alcoholemia fases pico máximo 30-90 minutos,b,Vol2,34
+D,51,Conducción habilidades control mandos normas,a,Vol1,68
+D,52,Alcohol penal sanciones administrativas prisión,a,Vol2,34
+D,53,Alcohol comportamiento infracciones señalizar,b,Vol2,34
+D,54,Autopista autovía velocidad menor percepcio,b,Vol1,99
+D,55,Carretera mortalidad velocidad factores,a,Vol2,20
+D,56,Reacción toma decisiones complejo proceso,b,Vol1,68
+D,57,Conductas agresivas competir usuarios,a,Vol1,85
+D,58,Deslumbramiento mirar fijo conductor,c,Vol1,99
+D,59,Atención entorno coordinar información,a,Vol1,108
+D,60,Alcohol conducción criminal tendencia,b,Vol2,34
+E,1,Conducta agresiva respuesta estado psicofísico,a,Vol1,85
+E,2,Estados emocionales ira conducción ansiedad,c,Vol1,85
+E,3,Variables agresión congestión tráfico,a,Vol1,85
+E,4,Víctima accidente heridas muertas 30 días,a,Vol1,12
+E,5,Esguince cervical latigazo 10 km/h,c,Vol1,50
+E,6,Oído percepción información previene,a,Vol1,99
+E,7,Lesiones cabeza consecuencias muerte coma,a,Vol1,49
+E,8,Estrés situaciones frecuentes tráfico,a,Vol1,85
+E,9,Estrés efectos ayuda levantarse mañana,b,Vol1,85
+E,10,Autopista autovía velocidad menor real,c,Vol1,99
+E,11,Profundidad espacio alterada alcohol,b,Vol1,99
+E,12,Elementos estables vía señalización,b,Vol1,99
+E,13,Atropello peatones extremidades piernas,c,Vol1,60
+E,14,Psicoestimulantes comportamiento agresivo volante,b,Vol2,64
+E,15,Capacidades atencionales selección orientación mantenimiento,c,Vol1,108
+E,16,Vuelco lesiones graves múltiples movimientos,a,Vol1,50
+E,17,Atención distintas fuentes información pierde,b,Vol1,108
+E,18,Factores riesgo comprenden previenen accidentes,c,Vol1,12
+E,19,Cinturón seguridad zona espinas ilíacas,c,Vol3,70
+E,20,Altas temperaturas distracción conducción,c,Vol1,85
+E,21,Impacto frontal arriba voltante costillas,a,Vol1,50
+E,22,Velocidad campo visión modificar,a,Vol1,99
+E,23,Alergia respiratoria Conducción visión borrosa,a,Vol1,99
+E,24,Fármacos enfermedad mayor riesgo,b,Vol2,84
+E,25,Móvil conducción percibe señales tráfico,a,Vol1,108
+E,26,Motocicletas vehículos accidentes relativos,c,Vol1,25
+E,27,Riesgo subjetivo percibe conductor,b,Vol1,83
+E,28,Comportamiento conductor predisposición decisiones,a,Vol1,68
+E,29,Toma decisiones percepción previsión decisión,b,Vol1,68
+E,30,Accidentes laborales itinere más numerosos,c,Vol1,12
+E,31,Vuelco gravedad tipo vehículo deformaciones,a,Vol1,50
+E,32,Comportamiento conductor toma decisiones,c,Vol1,68
+E,33,Antihistamínicos decisión tiempo tardanza,b,Vol2,84
+E,34,Alzhéimer desorientarse lugares desconocidos,c,Vol2,84
+E,35,Colisión alcance vehículo detenido,a,Vol1,50
+E,36,Atención selectiva estímulos irrelevantes,a,Vol1,108
+E,37,Impacto frontal arriba submarino,a,Vol1,50
+E,38,Atención selectiva elementos importantes tráfico,a,Vol1,108
+E,39,Accidentes carretera víctimas,c,Vol1,29
+E,40,Riesgo aceptación placer velocidad,b,Vol1,83
+E,41,Capacidades visuales riesgo accidente,b,Vol1,99
+E,42,Agudeza visual elementos distancia,a,Vol1,99
+E,43,Accidentes actuado grave,b,Vol1,12
+E,44,Conocimientos conducción centros observando,a,Vol1,68
+E,45,Accidentes tráfico entrada salida trabajo,a,Vol1,12
+E,46,Variables comportamiento agresivo ambientales personales,b,Vol1,85
+E,47,ABS mejoras técnicas aumentan riesgo,c,Vol3,75
+E,48,Estrés fase resistencia desgaste excesivo,b,Vol1,85
+E,49,Atropello peatones niños mayores físicas,b,Vol1,60
+E,50,Alergias limpiar coche moquetas,c,Vol1,99
+E,51,GPS conducción distracción accidente,b,Vol1,108
+E,52,Móvil manualmente infracción sanción,b,Vol1,108
+E,53,Conductas agresivas hostiles graves consecuencias,a,Vol1,85
+E,54,Estrés seguridad vial situación estresante,b,Vol1,85
+E,55,Conducta agresiva intención otros conductores,b,Vol1,85
+E,56,Conducción momento peligro cambio situación,b,Vol1,68
+E,57,Contacto vial manual infracciones penales,b,Vol1,108
+E,58,Contacto cambios rápidos carril,a,Vol1,108
+E,59,Atención sostenida fatiga alcohol,c,Vol1,108
+E,60,Actividades descanso durante conducción,c,Vol1,68
+F,1,Música conducción pérdida atención,c,Vol1,108
+F,2,Normativa tiempos conducción descanso UE,a,Vol2,128
+F,3,Turismos accidentes absolutos,b,Vol1,25
+F,4,Descanso insuficiente fatiga crónica capacidades,c,Vol2,106
+F,5,Conducción tráfico motoras capacidades,c,Vol1,68
+F,6,Conductas agresivas maniobras impulsivas,a,Vol1,85
+F,7,Cambiar horas sueño somnolencia precauciones,a,Vol2,106
+F,8,Fatiga conducir dificultad conducción,a,Vol2,128
+F,9,Higiene sueño evitar estimulantes 18-19,b,Vol2,106
+F,10,Accidentalidad interurbanas curvas,a,Vol2,20
+F,11,Recursos psicofisiológicos motivaciones actitudes,c,Vol1,68
+F,12,Somnolencia capacidad procesar información,b,Vol2,106
+F,13,Accidente itinere viaje trabajo,c,Vol1,12
+F,14,Tráfico elementos principios vía vehículo,b,Vol1,12
+F,15,Mirada desviar tarea conducción distracción,a,Vol1,108
+F,16,Factores riesgo aceptación enfadado ansioso,b,Vol1,83
+F,17,Riesgo conducción compartido consecuencias,a,Vol1,83
+F,18,Variables comportamiento agresivo ambientales personales,a,Vol1,85
+F,19,Conducta agresiva respuesta magnitud molestia,c,Vol1,85
+F,20,Accidentes prioritario salud pública,b,Vol1,12
+F,21,Visión periférica alterada distintos factores,b,Vol1,99
+F,22,Capacidad visual sensibilidad contraste objeto,c,Vol1,99
+F,23,Móvil conducción controla velocidad,b,Vol1,108
+F,24,Conducción habilidades control mandos normas,c,Vol1,68
+F,25,Sueño accidentes principalmente noche,c,Vol2,106
+F,26,Atención falta decisiones equivocadas,b,Vol1,108
+F,27,Trastornos sueño mayoría no impiden,b,Vol2,106
+F,28,Fatiga conducción paradas 30 minutos,b,Vol2,128
+F,29,Fatiga alteraciones visuales ilusiones ópticas,a,Vol1,99
+F,30,Accidente solitario gravedad alta velocidad,c,Vol1,12
+F,31,Mejoras tecnológicas vehículos supervisión mantenimiento,b,Vol3,75
+F,32,Factor tráfico relacionado factor humano,b,Vol1,12
+F,33,Conductas violentas comportamiento antisocial,a,Vol1,85
+F,34,Accidentalidad interurbanas curvas,c,Vol2,20
+F,35,Móvil conducción peligroso manual manos,c,Vol1,108
+F,36,Sueño conducción factor riesgo enemigo,b,Vol2,106
+F,37,Experiencia conducción identificar situaciones,b,Vol1,68
+F,38,Fatiga vehículo diseño asiento vibraciones,b,Vol2,128
+F,39,Conducción complejo proceso toma decisiones,c,Vol1,68
+F,40,Percepción tráfico captar interpretar información,a,Vol1,108
+F,41,Alterar riesgo comportamiento reducir,a,Vol1,83
+F,42,SAHS Apnea sueño 60% accidentes,c,Vol2,106
+F,43,Normativa tiempos conducción pausas 30 minutos,a,Vol2,128
+F,44,Sensibilidad contraste bajo distancia,a,Vol1,99
+F,45,Conductas agresivas hostiles graves,a,Vol1,85
+F,46,Estimulantes café té beneficiosas precaución,c,Vol2,64
+F,47,Accidente solitario indicios frenar,c,Vol1,12
+F,48,Fatiga volante factor peligroso,b,Vol2,106
+F,49,Somnolencia concentración afecta,b,Vol2,106
+F,50,Interpretaciones conducta segura demás peligrosos,a,Vol1,85
+F,51,Comer beber conduciendo desviar atención,a,Vol1,108
+F,52,Víctima accidente muertas heridas,c,Vol1,12
+F,53,Altas velocidades visión túnel,a,Vol1,99
+F,54,Alcohol drogas distancias seguridad,b,Vol1,108
+F,55,Toma decisiones acción maniobra,a,Vol1,68
+F,56,Higiene sueño abundante antes acostar,c,Vol2,106
+F,57,Fatiga riesgo accidente gafas sol,a,Vol1,99
+F,58,Pausas conducción conducir rápido,a,Vol2,128
+F,59,Fatiga capacidades visuales fatiga,a,Vol1,99
+F,60,Cambio neumáticos profundidad 1,6 mm,b,Vol2,16
+G,1,Niños musculatura cuello lesiones cervicales,a,Vol3,75
+G,2,Cinturón no llevar despedido riesgo,c,Vol3,70
+G,3,Carreteras convencionales atención baja,a,Vol1,99
+G,4,Chaleco dónde colocarse maletero,b,Vol2,128
+G,5,Seguridad pasiva minimizan consecuencias,c,Vol3,70
+G,6,Fallecidos dos ruedas cabeza golpesH,b,Vol1,60
+G,7,Cinturón accidente posible uso siempre,a,Vol3,70
+G,8,Colisiones laterales lesiones tórax,a,Vol1,52
+G,9,Neumáticos desgaste velocidad elevada,a,Vol2,16
+G,10,Lesión columna vertebral arriba peores,a,Vol1,49
+G,11,Airbag laterales protegen tórax cabeza,c,Vol3,75
+G,12,Accidentes preocupación sociedades modernas,c,Vol1,12
+G,13,Frenada emergencia sin ABS presión fondo,a,Vol3,75
+G,14,Seguridad preventiva amplitud superficie acristalada,b,Vol3,75
+G,15,Fallo mecánico muertes neumáticos,c,Vol2,16
+G,16,Retención infantil cambiar nuevo accidente,c,Vol3,75
+G,17,Impacto frontal arriba costillas,a,Vol1,50
+G,18,Neumático presión baja desgaste,b,Vol2,16
+G,19,Casco policarbonato seguridad paso tiempo,b,Vol3,75
+G,20,Reposacabezas efectivo activo automático,b,Vol3,75
+G,21,Tamaño peso vehículo seguridad,a,Vol3,75
+G,22,Accidentes pesados recuencia vías convencionales,a,Vol2,20
+G,23,Cinturón efecto submarino fenómeno,c,Vol3,70
+G,24,Motocicleta cilindrada columna vertebral,c,Vol1,58
+G,25,Cambiar neumáticos grietas bultos,c,Vol2,16
+G,26,Elemento tráfico adaptación factor humano,c,Vol1,12
+G,27,Cinturón pinza afecta eficacia,b,Vol3,70
+G,28,ESP estabilidad curvas accidente,a,Vol3,75
+G,29,Vuelco gravedad tipo vehículo,a,Vol1,50
+G,30,Turismo energía transforma lesiones,b,Vol1,40
+G,31,Neumáticos aceleraciones frenazos desgaste,a,Vol2,16
+G,32,Neumáticos estructura idéntica diferente,c,Vol2,16
+G,33,ABS frenada emergencia mojado,b,Vol3,75
+G,34,Chaleco dónde colocarse maletero,a,Vol2,128
+G,35,Casco colores claros visibles día,b,Vol3,75
+G,36,Atropello peatón agresivo vehículos,c,Vol1,60
+G,37,Seguridad preventiva asientos ergonómicos,b,Vol3,75
+G,38,Accidentes prioritario salud pública,b,Vol1,12
+G,39,Cinturón colocado cinta torácica clavícula,c,Vol3,70
+G,40,Cinturón no llevar despedido riesgo,b,Vol3,70
+G,41,OMS cinturón invento vidas,b,Vol3,70
+G,42,Impacto frontal arriba lesiones,b,Vol1,50
+G,43,Esguince cervical latigazo 10 km/h,c,Vol1,50
+G,44,Accidentes mayoría prevenir aprender,c,Vol1,12
+G,45,Riesgo noche duplicarse lesiones,c,Vol1,29
+G,46,Airbag evita muertes conductores,c,Vol3,75
+G,47,Lesiones turismos cabeza tórax,c,Vol1,49
+G,48,Vejez vehículo revisar precauciones,b,Vol2,16
+G,49,Accidente tráfico mecanismos aceleración,a,Vol1,40
+G,50,Retención infantil peso niño,c,Vol3,75
+G,51,Servofreno BAS presión emergencia,a,Vol3,75
+G,52,Reposacabezas traseras latigazo,b,Vol3,75
+G,53,Lesiones cabeza accidente muy graves,b,Vol1,49
+G,54,Cinturón eficacia OMS ningún,c,Vol3,70
+G,55,Colisión alcance esguince cervical,b,Vol1,50
+G,56,Luces sueño poca visibilidad,a,Vol1,99
+G,57,Detenerse frenado seguridad vehículo,a,Vol3,75
+G,58,Ciclomotor ciclista cabeza protección,b,Vol3,75
+G,59,Atropello peatón zona cuerpo,a,Vol1,60
+G,60,Casco características protección,b,Vol3,75
+H,1,Alcohol percepciones luces rojas,c,Vol2,34
+H,2,Centros Reconocimiento capacidades mínimas,a,Vol1,92
+H,3,Alcohol penal temeridad manifestación,c,Vol2,34
+H,4,Principios circulación responsabilidad precaución,c,Vol3,166
+H,5,Drogas perturbadoras pequeñas dosis,c,Vol2,64
+H,6,Cambios negativos comportamiento conflicto,b,Vol1,85
+H,7,Principio confianza circulación seguridad,c,Vol3,110
+H,8,Graves riesgo obstáculos vía,a,Vol3,180
+H,9,Drogas depresoras decisiones peligrosas,c,Vol2,64
+H,10,Normativa tráfico constante actualización,a,Vol3,166
+H,11,Alcohol comportamiento infracciones giros,b,Vol2,34
+H,12,Infracciones contrarias ley carácter,c,Vol3,166
+H,13,Alcoholemia fases ascendente meseta,b,Vol2,34
+H,14,Superar 60 km/h urbana delito,a,Vol3,180
+H,15,Cannabis conducción alteradas meses,a,Vol2,64
+H,16,Experiencia conducción automatizan,c,Vol1,68
+H,17,Seguridad conducción aumentar motivaciones,a,Vol1,68
+H,18,Anfetaminas repetitivos comovimientos,c,Vol2,64
+H,19,Comportamientos inadecuados volante,c,Vol1,85
+H,20,ITV inspección técnica características,c,Vol3,180
+H,21,Riesgo objetivo determinada situación,a,Vol1,83
+H,22,Tiempo reacción normal 0,75,a,Vol1,103
+H,23,Alcohol alcohol comida sangre,c,Vol2,34
+H,24,Infracciones puntos determinadas graves,b,Vol3,166
+H,25,Estupefacientes psicotrópicos puntos,a,Vol3,166
+H,26,50 km/h energía equivale piso,a,Vol1,42
+H,27,Velocidad inadecuada condiciones vía,b,Vol3,180
+H,28,Mínimo puntos infracción,a,Vol3,166
+H,29,Variables agresión territorio privado,b,Vol1,85
+H,30,Alcoholemia segura evitar alcohol,b,Vol2,34
+H,31,Éxtasis conducción euforia,c,Vol2,64
+H,32,Máximo puntos infracción,c,Vol3,166
+H,33,Cannabis distracción estímulo atención,c,Vol2,64
+H,34,Velocidad elevada fatiga conductor,c,Vol2,106
+H,35,Trucos alcoholemia pasar horas,c,Vol2,34
+H,36,Limitaciones velocidad accidentalidad,c,Vol2,20
+H,37,Velocidad elevada ejecución maniobras,b,Vol2,20
+H,38,Responsabilidad circulación pública,a,Vol3,110
+H,39,Agresión emocional conductor,a,Vol1,85
+H,40,Infracciones puntos graves muy,a,Vol3,166
+H,41,Atribuciones comunes culpar demás,a,Vol1,85
+H,42,Bebida rapidez tasa alcoholemia,b,Vol2,34
+H,43,Código Penal vehículo delito,a,Vol3,180
+H,44,Experiencia conducción identificar,c,Vol1,68
+H,45,Alcoholemia pruebas obligatorio delito,b,Vol2,34
+H,46,Compensación riesgo asumir confianza,b,Vol1,83
+H,47,Reacción distancia recorre control,a,Vol1,103
+H,48,Estimulantes activo inquieto,b,Vol2,64
+H,49,Motivado conducción cinturón,c,Vol3,70
+H,50,Principios circulación confianza precaución,a,Vol3,110
+H,51,Cambios negativos conflicto decisiones,c,Vol1,85
+H,52,Beber conducir repetir frecuencia,c,Vol2,34
+H,53,Estimulantes nicotina tabaco,c,Vol2,64
+H,54,Reglamento General Vehículos características,b,Vol3,180
+H,55,Exceso velocidad urbana delito,c,Vol2,20
+H,56,LSD alucinógeno capacidades,b,Vol2,64
+H,57,Alcohol capacidades psicomotrices coordinación,a,Vol2,34
+H,58,Violencia conducción rasgo,a,Vol1,85
+H,59,Conflicto cambio negativo,b,Vol1,85
+H,60,Control vehículo tiempo reacción,a,Vol1,103
